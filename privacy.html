@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Piona 개인정보처리방침</title>
+<style>
+  :root {
+    color-scheme: dark light;
+    --bg: #0c0c0b;
+    --card: #141413;
+    --line: #262422;
+    --fg: #f2efe9;
+    --sub: #8f8a83;
+    --accent: #d88d98;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f5f3ee;
+      --card: #faf8f4;
+      --line: #e0dbd1;
+      --fg: #191816;
+      --sub: #7c776f;
+      --accent: #b55b68;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15.5px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+  .brand { font-family: Georgia, serif; font-size: 18px; letter-spacing: 0.1em; color: var(--sub); text-decoration: none; display: inline-block; margin-bottom: 16px; }
+  h1 { font-size: 1.75rem; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; font-weight: 600; margin: 2.2rem 0 0.7rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+  p, li { color: var(--fg); }
+  .meta { color: var(--sub); font-size: 0.9rem; }
+  .note { border-left: 3px solid var(--accent); padding: 0.75rem 1rem; background: var(--card); border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.93rem; display: block; overflow-x: auto; }
+  th, td { text-align: left; padding: 0.6rem 0.65rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--sub); font-weight: 600; white-space: nowrap; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="index.html">Piona</a>
+  <h1>Piona 개인정보처리방침</h1>
+  <p class="meta">시행일: 2026년 12월 11일 · 서비스: Piona (피오나 · 커플 생리주기 &amp; 사랑 기록, 이하 “앱”)</p>
+
+  <p>앱은 두 사람이 함께 쓰는 기록 서비스이며, 건강과 관련된 민감한 정보를 다룹니다. 이 방침은 어떤 정보를 왜 수집하고, 어떻게 보호하며, 언제 삭제하는지 설명합니다.</p>
+
+  <h2>1. 수집하는 항목</h2>
+  <table>
+    <thead><tr><th>항목</th><th>목적</th><th>수집 방식</th></tr></thead>
+    <tbody>
+      <tr><td>소셜 계정 식별자 및 이메일</td><td>카카오·Google·Apple 로그인, 계정 복구</td><td>소셜 로그인 시 제공</td></tr>
+      <tr><td>닉네임 및 역할</td><td>파트너에게 표시되는 이름 및 화면 구성</td><td>사용자 입력</td></tr>
+      <tr><td>생리주기·컨디션·피임약 복용 기록</td><td>주기 예측, 케어 알림, 복용 알림</td><td>사용자 입력</td></tr>
+      <tr><td>커플 사랑 기록·추억(사진 포함)·버킷리스트·응원 메시지</td><td>커플 간 기록 공유, 타임라인 및 리포트</td><td>사용자 입력, 사진 업로드</td></tr>
+      <tr><td>푸시 토큰 및 기기 타임존</td><td>방해금지 시간을 반영한 케어·기념일 알림 전송</td><td>알림 허용 및 앱 실행 시 자동</td></tr>
+    </tbody>
+  </table>
+  <p>위치 정보, 연락처, 광고 식별자(IDFA/AAID)는 수집하지 않습니다.</p>
+
+  <h2>2. 민감정보 보호 원칙</h2>
+  <ul>
+    <li><strong>항목별 공유 통제</strong>: 파트너와 공유할 항목(주기·가임기·컨디션·피임약)은 사용자가 항목별로 직접 정합니다. 공유하지 않은 기록은 파트너에게 보이지 않습니다.</li>
+    <li><strong>개인 메모 분리 저장</strong>: 컨디션 비공개 메모와 사랑 기록 개인 회고는 공유 기록과 분리해 저장하며, 작성자 본인만 열람할 수 있습니다.</li>
+    <li><strong>판매·광고 금지</strong>: 제3자 광고에 쓰지 않고, 데이터 브로커에 판매하거나 제공하지 않습니다.</li>
+    <li><strong>암호화 및 보안 저장</strong>: 전송 구간은 TLS로 암호화하고, 기기 내 인증 토큰 및 앱 잠금 PIN은 운영체제 보안 저장소(Keychain/Keystore)에 저장합니다.</li>
+    <li><strong>접근 통제</strong>: 데이터베이스 행 단위 접근 규칙(RLS)으로 본인과 연결된 파트너의 허용된 범위만 조회됩니다. 앱 잠금(PIN, Face ID/생체 인증)과 화면 전환 가림을 켤 수 있습니다.</li>
+  </ul>
+
+  <h2>3. 처리 위탁 및 제3자 제공</h2>
+  <p>서비스 운영을 위해 클라우드 백엔드(Supabase: 인증, 데이터베이스, 비공개 파일 저장)와 푸시 알림 전송 서비스(Expo Push / APNs / FCM)를 이용합니다. 이들은 서비스 제공 목적으로만 데이터를 처리합니다. 법령에 따른 요구가 있는 경우를 제외하고 그 밖의 제3자에게 제공하지 않습니다.</p>
+
+  <h2>4. 보관 및 파기</h2>
+  <ul>
+    <li><strong>커플 연결 해제</strong>: 연결을 해제하는 즉시 상대방의 내 데이터 접근 권한이 회수됩니다.</li>
+    <li><strong>계정 영구 삭제</strong>: 앱의 설정에서 계정을 삭제하면 계정, 개인 기록, 본인이 업로드한 추억 사진, 푸시 토큰이 즉시 영구 삭제됩니다. 삭제는 되돌릴 수 없습니다.</li>
+    <li><strong>데이터 내보내기</strong>: 삭제 전에 설정의 데이터 내보내기(JSON·CSV)로 내 기록을 직접 백업할 수 있습니다.</li>
+    <li>백업에 남은 사본은 정해진 주기 안에 순차적으로 파기됩니다.</li>
+  </ul>
+
+  <h2>5. 이용자의 권리</h2>
+  <p>이용자는 언제든 자신의 정보를 열람·수정·삭제하고, 공유 범위를 바꾸고, 알림 권한을 철회할 수 있습니다. 앱에서 해결되지 않는 요청은 아래 연락처로 보내 주세요.</p>
+
+  <h2>6. 아동의 개인정보</h2>
+  <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 알고 수집하지 않습니다.</p>
+
+  <h2>7. 방침 변경</h2>
+  <p>내용이 바뀌면 시행일을 갱신하고, 중요한 변경은 앱 안에서 알립니다.</p>
+
+  <h2>8. 문의</h2>
+  <p class="note">개인정보 문의: <a href="mailto:min@neuralab.kr">min@neuralab.kr</a></p>
+</main>
+</body>
+</html>

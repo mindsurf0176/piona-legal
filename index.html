@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Piona (피오나) — 커플 생리주기 &amp; 사랑 기록</title>
+<style>
+  :root {
+    color-scheme: dark light;
+    --bg: #0c0c0b;
+    --card: #141413;
+    --line: #262422;
+    --fg: #f2efe9;
+    --sub: #8f8a83;
+    --accent: #d88d98;
+    --sage: #7fa99b;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f5f3ee;
+      --card: #faf8f4;
+      --line: #e0dbd1;
+      --fg: #191816;
+      --sub: #7c776f;
+      --accent: #b55b68;
+      --sage: #567d70;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font: 15.5px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 22px 80px; }
+  .brand { font-family: Georgia, serif; font-size: 32px; letter-spacing: 0.08em; margin-bottom: 10px; }
+  .tagline { font-size: 18px; font-weight: 500; margin-bottom: 10px; letter-spacing: -0.02em; }
+  .lead { color: var(--sub); max-width: 480px; margin-bottom: 36px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 18px;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: var(--fg);
+    border-top: 1px solid var(--line);
+  }
+  .row:first-child { border-top: none; }
+  .row:hover { opacity: 0.78; }
+  .row-sub { display: block; font-size: 13px; color: var(--sub); margin-top: 2px; }
+  .arrow { color: var(--accent); font-size: 15px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+  .pill {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .pill strong { display: block; font-size: 14.5px; font-weight: 600; margin-bottom: 4px; }
+  .pill span { font-size: 13px; color: var(--sub); }
+  footer { margin-top: 32px; font-size: 12.5px; color: var(--sub); line-height: 1.65; }
+  a.mail { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Piona</div>
+  <h1 class="tagline">커플 생리주기 &amp; 사랑 기록</h1>
+  <p class="lead">서로의 리듬과 컨디션을 조용히 공유하고, 둘만의 사랑 기록과 버킷리스트를 안전하게 남기는 프라이빗 커플 앱입니다.</p>
+
+  <div class="grid">
+    <div class="pill">
+      <strong>정밀 주기 링 &amp; 예측</strong>
+      <span>생리 주기·가임기 추정과 컨디션 체크인을 한눈에 확인합니다.</span>
+    </div>
+    <div class="pill">
+      <strong>항목별 프라이버시 통제</strong>
+      <span>주기·가임기·컨디션·피임약 공유 여부를 항목별로 직접 켜고 끕니다.</span>
+    </div>
+    <div class="pill">
+      <strong>사랑 기록 &amp; 12주 리듬</strong>
+      <span>공유 기록과 나만의 비공개 회고를 분리해 안전하게 보관합니다.</span>
+    </div>
+    <div class="pill">
+      <strong>추억 · 버킷리스트 · 케어 핑</strong>
+      <span>둘만의 일정, 사진 추억, 데이트 버킷과 따뜻한 응원을 함께 나눕니다.</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <a class="row" href="privacy.html">
+      <div>
+        <strong>개인정보처리방침</strong>
+        <span class="row-sub">수집 항목, 민감정보 보호, 보관·삭제 및 이용자 권리 안내</span>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="row" href="terms.html">
+      <div>
+        <strong>이용약관 및 의료 면책 조항</strong>
+        <span class="row-sub">서비스 이용 조건, 커플 연결/해제, 계정 삭제 안내</span>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>문의 및 지원: <a class="mail" href="mailto:min@neuralab.kr">min@neuralab.kr</a></p>
+    <p style="margin-top:6px;">본 앱의 주기·가임기 예측은 참고용이며 의학적 진단이나 피임 수단이 아닙니다.</p>
+  </footer>
+</main>
+</body>
+</html>
